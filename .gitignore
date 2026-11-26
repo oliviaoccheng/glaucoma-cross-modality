@@ -221,3 +221,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# FairDomain dataset
+data/
+datasets/
+raw_data/
+*.zip
+*.npz
+*.npy
+__MACOSX/
+
+# Model weights and embeddings
+checkpoints/
+embeddings/
+*.pt
+*.pth
+*.ckpt
+
+# Patient-level outputs
+results/per_patient/
+results/predictions/
+
+# Mac and notebook temporary files
+.DS_Store
+.ipynb_checkpoints/
+
+# Secrets
+.env

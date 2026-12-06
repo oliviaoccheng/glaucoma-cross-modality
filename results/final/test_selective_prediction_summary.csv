@@ -1,0 +1,7 @@
+Model,Modality,Total_patients,Retained_patients,Abstained_patients,Coverage,Risk_at_80pct_coverage,Accuracy_at_80pct_coverage,Risk_at_full_coverage
+DINOv2,SLO,2000,1600,400,0.8,0.2525,0.7475,0.2925
+DINOv2,OCT,2000,1600,400,0.8,0.361875,0.638125,0.389
+ConvNeXt B0,SLO,2000,1600,400,0.8,0.249375,0.750625,0.294
+ConvNeXt B0,OCT,2000,1600,400,0.8,0.356875,0.643125,0.3785
+ConvNeXt B,SLO,2000,1600,400,0.8,0.23125,0.76875,0.275
+ConvNeXt B,OCT,2000,1600,400,0.8,0.451875,0.548125,0.454
